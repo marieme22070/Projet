@@ -1,0 +1,21 @@
+# Python 3.11
+fastapi>=0.110.0,<1.0.0
+uvicorn[standard]>=0.27.0,<1.0.0
+pydantic>=2.6.0,<3.0.0
+pydantic-settings>=2.2.0,<3.0.0
+numpy>=1.26.0,<3.0.0
+pandas>=2.2.0,<3.0.0
+openpyxl>=3.1.0,<4.0.0
+scikit-learn>=1.4.0,<2.0.0
+sentence-transformers>=2.6.0,<4.0.0
+torch>=2.2.0,<3.0.0
+rapidfuzz>=3.6.0,<4.0.0
+joblib>=1.3.0,<2.0.0
+umap-learn>=0.5.5,<0.6.0
+hdbscan>=0.8.33,<0.9.0
+psycopg[binary]>=3.1.0,<4.0.0
+pytest>=8.0.0,<9.0.0
+httpx>=0.27.0,<1.0.0
+# Recherche vectorielle accélérée (optionnel ; sinon backend numpy)
+faiss-cpu>=1.8.0,<2.0.0
+# Optionnel (classification hiérarchique) : pip install "xgboost>=2.0.0,<3"

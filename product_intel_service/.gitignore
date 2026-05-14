@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.env
+.pytest_cache/
+.mypy_cache/
+
+# Fichiers Office temporaires
+~$*.xlsx
+~$*.xls
+
+# Artefacts et données générées / lourdes (reconstruits localement)
+artifacts/embeddings/
+artifacts/memory/
+artifacts/models/*.joblib
+artifacts/drafts.json
+artifacts/duplicates.json
+artifacts/eval/
+catalogue_ai_dataset_final.xlsx
+
+# Garder la structure vide
+!artifacts/.gitkeep
+!artifacts/embeddings/.gitkeep
+!artifacts/models/.gitkeep
